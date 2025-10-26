@@ -387,6 +387,8 @@ ifct2017.compositingCentres('North East compositing centre');
 
 Detailed *nutrient composition* of 542 key foods in India.
 
+> Available in both CSV and **JSON** formats for easy data access.
+
 <br>
 
 ```javascript
@@ -394,6 +396,7 @@ import * as ifct2017 from "jsr:@nodef/ifct2017";
 // ifct2017.loadCompositions() → corpus
 // ifct2017.compositionsSql([table], [options]) → SQL statements
 // ifct2017.compositionsCsv() → path of CSV file
+// ifct2017.compositionsJson() → path of JSON file
 // ifct2017.compositions(query)
 // → matches [{code, name, scie, lang, grup, regn, tags, ...}]
 
