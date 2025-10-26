@@ -534,6 +534,15 @@ export function compositionsCsv(): string {
 }
 
 
+/**
+ * Get JSON file URL for compositions.
+ * @returns JSON file URL
+ */
+export function compositionsJson(): string {
+  return import.meta.resolve('./index.json');
+}
+
+
 function tsvector(tab: string, cols: Record<string, string>) {
   const {code, name, scie, lang, grup, tags} = cols;
   return `setweight(to_tsvector('english', "code"), '${code}')||`+
